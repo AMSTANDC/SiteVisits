@@ -1,0 +1,15 @@
+{
+  "name": "AMS Site Actions Log",
+  "short_name": "Site Actions",
+  "description": "AMS Security site visit notes and action tracking",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f5f7",
+  "theme_color": "#1f4e8c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
