@@ -1,6 +1,6 @@
 // Caches the app shell so the app opens (and shows the "no connection" screen) when offline.
 // Bump the version when you change index.html so devices pick up the new copy.
-const CACHE = 'site-actions-v1';
+const CACHE = 'site-actions-v2';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
